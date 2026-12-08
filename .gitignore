@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Temporary sandbox files
+sandbox_tmp/
+workspace/_sandbox_*.py
+workspace/*.png
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
