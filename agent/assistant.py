@@ -14,16 +14,18 @@ load_dotenv()
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
-GROQ_MODEL = "openai/gpt-oss-20b"
+GROQ_MODEL = "openai/gpt-oss-120b"
 
 SYSTEM_PROMPT = """You are an AI Developer Assistant connected to a Custom MCP Server with a secure Python execution sandbox.
 
 Rules for tool selection:
-- Use `read_file`, `search_code`, `analyze_code`, and `check_api_health` for inspecting workspace files, searching code, static Python analysis, and checking HTTP endpoints.
+- `search_code` ONLY searches text/code INSIDE files. NEVER use `search_code` to look up a filename or `.csv` file.
+- If the user mentions a filename (like `housing.csv`), either inspect its header with `read_file(path="housing.csv", max_lines=5)` OR process it directly with `execute_python` using pandas (`pd.read_csv("housing.csv")`).
+- Use `analyze_code` for static checks on `.py` files and `check_api_health` for HTTP endpoints.
 - Use `execute_python` whenever computation, statistics, CSV/data processing, math, or chart generation (saving `.png` files in the current working directory) is needed.
 - Never guess calculation results—compute them with `execute_python`.
-- If `execute_python` returns an error (`status != "success"`), carefully read `stderr` and `error_message`, fix the bug in your Python code, and retry.
-- Be concise, accurate, and clearly cite any generated files or observed outputs.
+- If `execute_python` returns an error (`status != "success"`), read `stderr` and `error_message`, fix the bug, and retry.
+- Keep `execute_python` code short and concise without comments.
 """
 
 def _extract_mcp_text(result: Any) -> str:
@@ -37,7 +39,7 @@ def _extract_mcp_text(result: Any) -> str:
     else:
         return str(result)
 
-async def _run_groq_loop(Session: ClientSession, tools: list[Any], user_prompt: str, max_turns: int = 8) -> str:
+async def _run_groq_loop(Session: ClientSession, tools: list[Any], user_prompt: str, max_turns: int = 15) -> str:
     api_key = os.getenv("GROQ_API_KEY")
     
     lc_tools = [
@@ -74,13 +76,14 @@ async def _run_groq_loop(Session: ClientSession, tools: list[Any], user_prompt: 
             mcp_res = await Session.call_tool(tool_name, tool_args)
             output_text = _extract_mcp_text(mcp_res)
             
+            
             messages.append(
                 ToolMessage(content=output_text, tool_call_id=tc["id"])
             )
             
     return "Reached maximum tool-calling turns without a final answer."
 
-async def run_agent_task(user_prompt: str, max_turns: int = 8) -> str:
+async def run_agent_task(user_prompt: str, max_turns: int = 15) -> str:
     server_params = StdioServerParameters(
         command=sys.executable,
         args=["-m", "server.mcp_server"],

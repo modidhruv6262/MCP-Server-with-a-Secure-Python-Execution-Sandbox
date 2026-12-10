@@ -41,3 +41,128 @@
 2026-12-10 11:58:18,816 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=111
 2026-12-10 11:58:53,183 | INFO | server.tools | Tool execute_python called: code_length=32
 2026-12-10 11:58:53,294 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=95
+2026-12-10 12:15:55,343 | INFO | server.tools | Tool execute_python called: code_length=25
+2026-12-10 12:15:55,456 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=89
+2026-12-10 12:16:49,396 | INFO | server.tools | Tool execute_python called: code_length=89
+2026-12-10 12:16:49,510 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=95
+2026-12-10 12:19:38,546 | INFO | server.tools | Tool execute_python called: code_length=13
+2026-12-10 12:19:38,658 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=94
+2026-12-10 12:20:53,218 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:20:54,592 | INFO | server.tools | Tool search_code called: query='', ext='.py'
+2026-12-10 12:20:55,195 | INFO | server.tools | Tool search_code called: query='.', ext=''
+2026-12-10 12:20:55,793 | INFO | server.tools | Tool read_file called: path=housing.csv, max_lines=10
+2026-12-10 12:20:56,593 | INFO | server.tools | Tool read_file called: path=buggy_sample.py, max_lines=200
+2026-12-10 12:20:57,206 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:20:59,796 | INFO | server.tools | Tool search_code called: query='.', ext=''
+2026-12-10 12:21:37,761 | INFO | server.tools | Tool read_file called: path=housing.csv, max_lines=20
+2026-12-10 12:22:23,549 | INFO | server.tools | Tool search_code called: query='housing.csv', ext='csv'
+2026-12-10 12:22:24,065 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:22:24,558 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:22:25,048 | INFO | server.tools | Tool search_code called: query='', ext='csv'
+2026-12-10 12:22:25,254 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:22:25,686 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:22:26,268 | INFO | server.tools | Tool search_code called: query='housing', ext=''
+2026-12-10 12:22:26,749 | INFO | server.tools | Tool read_file called: path=housing.csv, max_lines=20
+2026-12-10 12:22:51,169 | INFO | server.tools | Tool search_code called: query='housing.csv', ext='csv'
+2026-12-10 12:22:51,665 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:22:52,177 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:22:52,622 | INFO | server.tools | Tool search_code called: query='housing', ext='csv'
+2026-12-10 12:22:53,166 | INFO | server.tools | Tool read_file called: path=housing.csv, max_lines=20
+2026-12-10 12:22:53,894 | INFO | server.tools | Tool execute_python called: code_length=677
+2026-12-10 12:22:54,040 | INFO | server.tools | execute_python finished: status=error, backend=restricted_subprocess, time_ms=130
+2026-12-10 12:22:54,512 | INFO | server.tools | Tool execute_python called: code_length=58
+2026-12-10 12:22:54,745 | INFO | server.tools | execute_python finished: status=error, backend=restricted_subprocess, time_ms=205
+2026-12-10 12:23:11,778 | INFO | server.tools | Tool execute_python called: code_length=801
+2026-12-10 12:23:12,179 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=376
+2026-12-10 12:23:43,739 | INFO | server.tools | Tool search_code called: query='housing.csv', ext='csv'
+2026-12-10 12:23:44,197 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:23:44,916 | INFO | server.tools | Tool search_code called: query='', ext='csv'
+2026-12-10 12:23:45,444 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:23:45,756 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:23:46,227 | INFO | server.tools | Tool search_code called: query='', ext='csv'
+2026-12-10 12:23:47,712 | INFO | server.tools | Tool search_code called: query='.', ext='csv'
+2026-12-10 12:24:03,718 | INFO | server.tools | Tool execute_python called: code_length=516
+2026-12-10 12:24:03,855 | INFO | server.tools | execute_python finished: status=error, backend=restricted_subprocess, time_ms=120
+2026-12-10 12:26:27,907 | INFO | server.tools | Tool search_code called: query='housing.csv', ext='csv'
+2026-12-10 12:26:28,414 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:26:28,711 | INFO | server.tools | Tool search_code called: query='', ext='csv'
+2026-12-10 12:26:29,229 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:26:29,800 | INFO | server.tools | Tool search_code called: query='', ext='csv'
+2026-12-10 12:27:21,039 | INFO | server.tools | Tool search_code called: query='housing.csv', ext='csv'
+2026-12-10 12:27:21,668 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:27:22,179 | INFO | server.tools | Tool search_code called: query='housing.csv', ext='csv'
+2026-12-10 12:27:22,690 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:27:23,134 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:27:23,489 | INFO | server.tools | Tool search_code called: query='', ext='csv'
+2026-12-10 12:27:23,834 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:27:24,182 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:25,356 | INFO | server.tools | Tool search_code called: query='housing.csv', ext='csv'
+2026-12-10 12:30:25,748 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:26,266 | INFO | server.tools | Tool search_code called: query='housing.csv', ext='csv'
+2026-12-10 12:30:26,884 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:27,174 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:27,451 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:28,000 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:28,496 | INFO | server.tools | Tool search_code called: query='', ext='csv'
+2026-12-10 12:30:28,949 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:29,465 | INFO | server.tools | Tool search_code called: query='', ext='csv'
+2026-12-10 12:30:29,789 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:31,405 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:38,255 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:48,964 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:30:54,969 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:31:04,878 | INFO | server.tools | Tool search_code called: query='housing.csv', ext='csv'
+2026-12-10 12:31:06,495 | INFO | server.tools | Tool search_code called: query='', ext='csv'
+2026-12-10 12:31:12,175 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:31:14,709 | INFO | server.tools | Tool search_code called: query='.', ext='csv'
+2026-12-10 12:31:35,791 | INFO | server.tools | Tool search_code called: query='', ext=''
+2026-12-10 12:34:49,380 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:34:51,324 | INFO | server.tools | Tool read_file called: path=housing.csv, max_lines=5
+2026-12-10 12:34:52,117 | INFO | server.tools | Tool execute_python called: code_length=460
+2026-12-10 12:34:52,306 | INFO | server.tools | execute_python finished: status=error, backend=restricted_subprocess, time_ms=171
+2026-12-10 12:40:31,372 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:40:32,934 | INFO | server.tools | Tool read_file called: path=housing.csv, max_lines=5
+2026-12-10 12:40:34,125 | INFO | server.tools | Tool execute_python called: code_length=376
+2026-12-10 12:40:37,235 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=3081
+2026-12-10 12:40:59,277 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:41:00,576 | INFO | server.tools | Tool read_file called: path=housing.csv, max_lines=5
+2026-12-10 12:41:01,532 | INFO | server.tools | Tool execute_python called: code_length=376
+2026-12-10 12:41:02,943 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=1392
+2026-12-10 12:41:25,615 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:41:26,896 | INFO | server.tools | Tool read_file called: path=housing.csv, max_lines=5
+2026-12-10 12:41:28,404 | INFO | server.tools | Tool execute_python called: code_length=455
+2026-12-10 12:41:36,495 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=8073
+2026-12-10 12:42:13,534 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:42:14,674 | INFO | server.tools | Tool search_code called: query='buggy_sample.py', ext='py'
+2026-12-10 12:42:15,485 | INFO | server.tools | Tool search_code called: query='', ext='py'
+2026-12-10 12:42:15,826 | INFO | server.tools | Tool search_code called: query='', ext='py'
+2026-12-10 12:42:16,478 | INFO | server.tools | Tool search_code called: query='buggy', ext='py'
+2026-12-10 12:42:17,678 | INFO | server.tools | Tool search_code called: query='', ext='py'
+2026-12-10 12:42:18,630 | INFO | server.tools | Tool execute_python called: code_length=248
+2026-12-10 12:42:18,653 | INFO | server.tools | execute_python finished: status=blocked, backend=restricted_subprocess, time_ms=0
+2026-12-10 12:42:19,233 | INFO | server.tools | Tool execute_python called: code_length=71
+2026-12-10 12:42:19,349 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=98
+2026-12-10 12:42:19,976 | INFO | server.tools | Tool read_file called: path=buggy_sample.py, max_lines=400
+2026-12-10 12:42:59,752 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:43:00,905 | INFO | server.tools | Tool analyze_code called: path=sample.py
+2026-12-10 12:44:09,663 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:44:11,356 | INFO | server.tools | Tool search_code called: query='eval', ext='.py'
+2026-12-10 12:44:12,083 | INFO | server.tools | Tool read_file called: path=sample.py, max_lines=200
+2026-12-10 12:44:36,270 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:44:38,069 | INFO | server.tools | Tool check_api_health called: url=https://httpbin.org/status/200
+2026-12-10 12:45:17,252 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:45:19,823 | INFO | server.tools | Tool check_api_health called: url=https://google.com/status/200
+2026-12-10 12:45:28,676 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:45:30,040 | INFO | server.tools | Tool check_api_health called: url=https://google.com
+2026-12-10 12:45:56,532 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 12:45:57,620 | INFO | server.tools | Tool execute_python called: code_length=123
+2026-12-10 12:45:57,726 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=89
+2026-12-10 12:46:24,192 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 13:51:08,318 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 13:52:20,558 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 13:55:46,276 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 13:57:43,992 | INFO | server.mcp_server | Starting mcp server (workspace = C:\Code\MCP Server with a Secure Python Execution Sandbox\MCP Server with a Secure Python Execution Sandbox\workspace)
+2026-12-10 13:57:46,386 | INFO | server.tools | Tool execute_python called: code_length=803
+2026-12-10 13:57:46,503 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=91
+2026-12-10 13:57:47,619 | INFO | server.tools | Tool execute_python called: code_length=809
+2026-12-10 13:57:47,748 | INFO | server.tools | execute_python finished: status=success, backend=restricted_subprocess, time_ms=111

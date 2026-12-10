@@ -16,7 +16,7 @@ log_dir.mkdir(parents=True, exist_ok=True)
 
 sandbox_backend = os.getenv("sandbox_backend", "auto").lower()
 sandbox_docker_image = os.getenv("sandbox_docker_image", "mcp-python-sandbox:latest")
-sandbox_timeout_seconds = int(os.getenv("SANDBOX_TIMEOUT_SECONDS", "15"))
+sandbox_timeout_seconds = int(os.getenv("SANDBOX_TIMEOUT_SECONDS", "30"))
 sandbox_memory_limit = os.getenv("SANDBOX_MEMORY_LIMIT", "256m")
 sandbox_cpu_limit = os.getenv("SANDBOX_CPU_LIMIT", "0.5")
 sandbox_pids_limit = int(os.getenv("SANDBOX_PIDS_LIMIT", "64"))

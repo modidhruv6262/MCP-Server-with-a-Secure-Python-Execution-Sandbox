@@ -4,7 +4,7 @@ from sandbox.runner import is_docker_available
 from server.config import *
 from server.tools import *
 
-logger = logging.getLogger("server.mcp_server")
+logger = get_logger("server.mcp_server")
 
 mcp = MCPServer("Server-python-sandbox-mcp")
 
@@ -15,7 +15,7 @@ def read_file(path: str, max_lines: int = 500) -> str:
 
 @mcp.tool()
 def search_code(query: str, file_extension: str = "", case_sensitive: bool = False, max_result: int = 50) -> str:
-    """Search for the text across the workspace"""
+    """Search for text or code patterns INSIDE file contents"""
     return json.dumps(search_code_impl(query, file_extension, case_sensitive, max_result), indent = 2)
 
 @mcp.tool()
@@ -31,7 +31,7 @@ def check_api_health(url: str, timeout_seconds: int = 5) -> str:
 @mcp.tool()
 def execute_python(code: str, timeout_seconds: int = 15) -> str:
     """Executes the python code safely inside sandbox"""
-    return json.dumps(execute_python_impl(code = code, timeout_seconds = timeout_seconds), indent = 15)
+    return json.dumps(execute_python_impl(code = code, timeout_seconds = timeout_seconds), indent = 2)
 
 @mcp.resource("workspace://files")
 def list_workspace_files() -> str:
