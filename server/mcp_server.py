@@ -21,7 +21,7 @@ def search_code(query: str, file_extension: str = "", case_sensitive: bool = Fal
 @mcp.tool()
 def analyze_code(path: str) -> str:
     """Analyze the python code for syntax, style and saftey issues in workspace"""
-    return json.dumps(analyze_code_impl(path: str), indent = 2)
+    return json.dumps(analyze_code_impl(path = path), indent = 2)
 
 @mcp.tool()
 def check_api_health(url: str, timeout_seconds: int = 5) -> str:
@@ -47,7 +47,7 @@ def list_workspace_files() -> str:
     
     return json.dumps({"workspace" : str(workspace_dir), "files" : files}, indent = 2)
 
-@mcp.resources("logs://execution")
+@mcp.resource("logs://execution")
 def get_recent_execution_logs() -> str:
     """Return the most recent 50 lines of execution logs"""
     log_file = log_dir / "mcp_server.log"
