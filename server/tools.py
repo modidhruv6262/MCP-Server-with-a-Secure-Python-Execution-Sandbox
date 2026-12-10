@@ -12,7 +12,7 @@ logger = get_logger("server.tools")
 def read_file_impl(path: str, max_lines:int = 500) -> dict[str, Any]:
     logger.info("Tool read_file called: path=%s, max_lines=%s", path, max_lines)
     try:
-        if max_lines > 1 and max_lines < 5000:
+        if max_lines < 1 and max_lines > 5000:
                 raise ValidationError("lines must be betweeen 1 and 5000")
             
         target = resolve_workspace_path(path, must_exist = True)
